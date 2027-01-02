@@ -1,0 +1,1 @@
+print("f6 is add on ld in main")
